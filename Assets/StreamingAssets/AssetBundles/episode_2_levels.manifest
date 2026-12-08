@@ -1,0 +1,79 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.6.8f1
+CRC: 2379321579
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c9e78c4fa20b4fd0bdedfd60a0e534bf
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: e5fa3cfbcd996fde7052e63f95e92446
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3b8eeae674dfe0ba6095986712c209ec
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 49
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/data/levels/episode_2/scenario_90_data.bytes
+- Assets/data/levels/episode_2_cave/track_18_data.bytes
+- Assets/data/levels/episode_2/scenario_91_data.bytes
+- Assets/data/levels/episode_2_cave/track_22_data.bytes
+- Assets/data/levels/episode_2_cave/scenario_76_data.bytes
+- Assets/data/levels/episode_2/scenario_85_data.bytes
+- Assets/data/levels/episode_2/course_04_data.bytes
+- Assets/data/levels/episode_2/track_25_data.bytes
+- Assets/data/levels/episode_2/track_14_data.bytes
+- Assets/data/levels/episode_2/scenario_58_data.bytes
+- Assets/data/levels/episode_2/track_28_data.bytes
+- Assets/data/levels/episode_2/scenario_72_data.bytes
+- Assets/data/levels/episode_2/track_27_data.bytes
+- Assets/data/levels/episode_2/scenario_63_data.bytes
+- Assets/data/levels/episode_2/track_12_data.bytes
+- Assets/data/levels/episode_2/scenario_73_data.bytes
+- Assets/data/audio/backgroundmusic/AmbientMorning.prefab
+- Assets/data/levels/episode_2/scenario_92_data.bytes
+- Assets/data/levels/episode_2/track_21_data.bytes
+- Assets/data/levels/episode_2/scenario_75_data.bytes
+- Assets/data/levels/episode_2/scenario_70_data.bytes
+- Assets/data/levels/episode_2/scenario_61_data.bytes
+- Assets/data/levels/episode_2/track_20_data.bytes
+- Assets/data/textures/cutscenes/Comic_Episode_2a_middle_01.png
+- Assets/data/levels/episode_2/track_31_data.bytes
+- Assets/data/levels/episode_2/scenario_69_data.bytes
+- Assets/data/levels/episode_2_cave/scenario_89_data.bytes
+- Assets/data/levels/episode_2/scenario_88_data.bytes
+- Assets/data/levels/episode_2_cave/scenario_65_data.bytes
+- Assets/data/levels/episode_2/scenario_67_data.bytes
+- Assets/data/levels/episode_2/scenario_80_data.bytes
+- Assets/data/levels/episode_2/course_02_data.bytes
+- Assets/data/levels/episode_2/scenario_82_data.bytes
+- Assets/data/levels/episode_2/scenario_79_data.bytes
+- Assets/data/levels/episode_2/scenario_94_data.bytes
+- Assets/data/levels/episode_2/scenario_74_data.bytes
+- Assets/data/levels/episode_2/scenario_59_data.bytes
+- Assets/data/levels/episode_2/track_29_data.bytes
+- Assets/data/textures/cutscenes/Comic_Episode_2a_outro_01.png
+- Assets/data/levels/episode_2/scenario_60_data.bytes
+- Assets/data/levels/episode_2_cave/scenario_62_data.bytes
+- Assets/data/levels/episode_2_cave/scenario_84_data.bytes
+- Assets/data/textures/cutscenes/Comic_Episode_2a_Intro_01.png
+- Assets/data/levels/episode_2_cave/scenario_77_data.bytes
+- Assets/data/levels/episode_2_cave/scenario_93_data.bytes
+- Assets/data/levels/episode_2/scenario_87_data.bytes
+- Assets/data/levels/episode_2/scenario_81_data.bytes
+- Assets/data/levels/episode_2/scenario_86_data.bytes
+- Assets/data/levels/episode_2/scenario_71_data.bytes
+Dependencies: []

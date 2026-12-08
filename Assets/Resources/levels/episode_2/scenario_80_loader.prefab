@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: scenario_80_loader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc530482c6d2893c9756fbb3a530671d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_sceneName: scenario_80
+  m_singletonSpawner: {fileID: 1709254077376921, guid: 5275028a6a0b7174d95818bd6e48ebb4, type: 2}
+  m_prefabs:
+  - {fileID: 1709254077376921, guid: 7e00c6f6148c7a14091252bcc964b95f, type: 2}
+  - {fileID: 1709254077376921, guid: 94d781661f4d95e419df23e4fd905fdd, type: 2}
+  - {fileID: 1709254077376921, guid: cc5ba6f654000fb4eb003f7441e4f666, type: 2}
+  - {fileID: 1709254077376921, guid: baa3b1073480b124784ffdbcd8ddab06, type: 2}
+  - {fileID: 1709254077376921, guid: de8ce2a61c2fd6d408f05e819a305666, type: 2}
+  - {fileID: 1709254077376921, guid: 91d796f243ff9d6429c05ced341ecfde, type: 2}
+  - {fileID: 1709254077376921, guid: c28f9444a1e6453438e5a7f21618868b, type: 2}
+  - {fileID: 1709254077376921, guid: a2f576c553c5ccf42af887fa5cfcffc0, type: 2}
+  - {fileID: 1709254077376921, guid: ce0c160400926f94cbe449597166c347, type: 2}
+  - {fileID: 1709254077376921, guid: 18cf77b062265d644873dd5774bab85a, type: 2}
+  - {fileID: 1709254077376921, guid: 990b095c147cf564e954b3042bc79d5a, type: 2}
+  - {fileID: 1709254077376921, guid: 96dac2ca6e1dbd24db99bb85f80ca5ec, type: 2}
+  - {fileID: 1709254077376921, guid: 8ae2b204e7948144f929620b88a2cb32, type: 2}
+  - {fileID: 1709254077376921, guid: e2de3f7dee4d37343887f2e6bef57ed7, type: 2}
+  - {fileID: 1709254077376921, guid: e2de3f7dee4d37343887f2e6bef57ed7, type: 2}
+  - {fileID: 1709254077376921, guid: 3e0de4a01da17e04693751362a527e73, type: 2}
+  - {fileID: 1709254077376921, guid: 96dac2ca6e1dbd24db99bb85f80ca5ec, type: 2}
+  - {fileID: 1709254077376921, guid: 6e653493106fb2147ba09c917c86d405, type: 2}
+  - {fileID: 1709254077376921, guid: f5ea460e1c3efdc44a695965e09b0179, type: 2}
+  - {fileID: 1709254077376921, guid: 5c2ba965381e4204d89a08bb00f2c085, type: 2}
+  - {fileID: 1709254077376921, guid: 0b08e66f9e70ad5459dd040ed0333907, type: 2}
+  - {fileID: 1709254077376921, guid: e090806a0b423104ea12fd2f8fbbabc6, type: 2}
+  - {fileID: 1709254077376921, guid: 3818b1dd19dded443ade6b41a13150b5, type: 2}
+  - {fileID: 1709254077376921, guid: 97c16314f4edcd748950017d540fc936, type: 2}
+  - {fileID: 1709254077376921, guid: d9d7cedcd5339224baa267990b6e1135, type: 2}
+  - {fileID: 1709254077376921, guid: 0eda446d8edc99b4ca98eab6d2bbf9f0, type: 2}
+  - {fileID: 1709254077376921, guid: 318116a40be0f584fa834b42d0148a9c, type: 2}
+  - {fileID: 1709254077376921, guid: b21cf54fa6cb4314c80fbfc506347b5d, type: 2}
+  - {fileID: 1709254077376921, guid: e090806a0b423104ea12fd2f8fbbabc6, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  m_references:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 11500000, guid: 8d88bbc7b34d3fb5df33debc147f670d, type: 3}
+  - {fileID: 1709254077376921, guid: 84746bdad9024e644a022b75334f2695, type: 2}
+  - {fileID: 4900000, guid: 05280ccfdebf44e4789beabd2dd1c675, type: 3}
+  - {fileID: 4900000, guid: 9e94d19db376d2041b778df2aadbe7ab, type: 3}
+  - {fileID: 2800000, guid: 2e9513d5fa2a0c84694fdc2ed42dfd8f, type: 3}
+  - {fileID: 2800000, guid: c2d8e685330eba64487f7b408463044c, type: 3}
+  - {fileID: 2800000, guid: 82b15273f121ac545b9ec00a2d691ddb, type: 3}
+  - {fileID: 2800000, guid: 2e9513d5fa2a0c84694fdc2ed42dfd8f, type: 3}
+  - {fileID: 2800000, guid: c2d8e685330eba64487f7b408463044c, type: 3}
+  - {fileID: 2800000, guid: 82b15273f121ac545b9ec00a2d691ddb, type: 3}
+  - {fileID: 2800000, guid: 2e9513d5fa2a0c84694fdc2ed42dfd8f, type: 3}
+  - {fileID: 2800000, guid: c2d8e685330eba64487f7b408463044c, type: 3}
+  - {fileID: 2800000, guid: 82b15273f121ac545b9ec00a2d691ddb, type: 3}
+  m_data:
+    assetBundle: Episode_2_Levels
+    assetName: scenario_80_data
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1709254077376921}
+  m_IsPrefabParent: 1

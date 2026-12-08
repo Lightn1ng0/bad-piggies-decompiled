@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<build>
+	<!-->
+		Build customization parameters used for enabling in-game features and to govern the Android build process.
+		NOTE: This file is overwritten by the buildXMLJenkins.py script.
+	<-->
+	<parameters>
+		
+		<rovio_news>
+			<enabled>true</enabled>
+		</rovio_news>
+		
+		<ads>
+			<enabled>true</enabled>
+		</ads>
+		
+		<iap>
+			<enabled>false</enabled>
+			<provider>WP8</provider>
+		</iap>
+		
+		<flurry>
+			<enabled>true</enabled>
+		</flurry>
+		
+		<skynest>
+			<!-- development, staging, production -->
+			<backend>staging</backend>
+		</skynest>
+
+		<content_limited>true</content_limited>
+		<hd_build>false</hd_build>
+		<cheats_enabled>false</cheats_enabled>
+		<svn_revision>1</svn_revision>
+		<application_version>1.6.0</application_version>
+		
+		<development_build>false</development_build>
+		<script_debugging>false</script_debugging>
+		<customer_id>GooglePlay</customer_id>
+		
+		<china_version>false</china_version>
+		
+		<enable_appup>false</enable_appup>
+	</parameters>
+</build>

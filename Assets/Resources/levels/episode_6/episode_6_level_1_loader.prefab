@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: episode_6_level_1_loader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc530482c6d2893c9756fbb3a530671d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_sceneName: episode_6_level_1
+  m_singletonSpawner: {fileID: 1709254077376921, guid: 5275028a6a0b7174d95818bd6e48ebb4, type: 2}
+  m_prefabs:
+  - {fileID: 1709254077376921, guid: 0c5121f9a5b8c8e4b9fab7e9cb14b12a, type: 2}
+  - {fileID: 1709254077376921, guid: cc5ba6f654000fb4eb003f7441e4f666, type: 2}
+  - {fileID: 1709254077376921, guid: 91322f926f76e8b499de8816da937335, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 08846d79adb271b429319bb0887d3e4c, type: 2}
+  - {fileID: 1709254077376921, guid: 052c344dffab78248b1cca719c4cdd22, type: 2}
+  - {fileID: 1709254077376921, guid: 6525f73b6a9c2084db352b3536b9f5f0, type: 2}
+  - {fileID: 1709254077376921, guid: 36b7d60f3cc7cb24b8243210c5823cce, type: 2}
+  - {fileID: 1709254077376921, guid: 8ce75fc5bec30854987861c45dfa224a, type: 2}
+  - {fileID: 1709254077376921, guid: 330563ec55fe5d84cbaf35cebee43af4, type: 2}
+  - {fileID: 1709254077376921, guid: bd6df0ff8f4e5fb4ba4e43d9159bf21a, type: 2}
+  - {fileID: 1709254077376921, guid: fcab7f4caea426f4185718064a1dd03b, type: 2}
+  - {fileID: 1709254077376921, guid: 84a7a697886d0e240830ff701a2c1ab8, type: 2}
+  - {fileID: 1709254077376921, guid: f694d1ee7976cd241bad1098fa8f53b5, type: 2}
+  - {fileID: 1709254077376921, guid: be041ab630657ed4dbb8b82cd8eb3e17, type: 2}
+  - {fileID: 1709254077376921, guid: 6128e0dde3d482b42aca9968b0447d1a, type: 2}
+  - {fileID: 1709254077376921, guid: 73bb157ac2d6c6a4ba73efc472d21390, type: 2}
+  - {fileID: 1709254077376921, guid: aad5a969663e1ff49b99116fa02de0cc, type: 2}
+  - {fileID: 1709254077376921, guid: 3ecb9a7f0301f3f43beba938c8c9d36d, type: 2}
+  - {fileID: 1709254077376921, guid: 3ecb9a7f0301f3f43beba938c8c9d36d, type: 2}
+  - {fileID: 1709254077376921, guid: 7e00c6f6148c7a14091252bcc964b95f, type: 2}
+  - {fileID: 1709254077376921, guid: 1bec986d2b490784184a8889b9d42d78, type: 2}
+  - {fileID: 1709254077376921, guid: 979f03570c2654a4ca6d6c0ea580d08d, type: 2}
+  - {fileID: 1709254077376921, guid: 207335c2cbc4fd945b5d214e53df19f7, type: 2}
+  - {fileID: 1709254077376921, guid: d9d7cedcd5339224baa267990b6e1135, type: 2}
+  - {fileID: 1709254077376921, guid: 0eda446d8edc99b4ca98eab6d2bbf9f0, type: 2}
+  - {fileID: 1709254077376921, guid: 91322f926f76e8b499de8816da937335, type: 2}
+  - {fileID: 1709254077376921, guid: 91322f926f76e8b499de8816da937335, type: 2}
+  - {fileID: 1709254077376921, guid: 3ecb9a7f0301f3f43beba938c8c9d36d, type: 2}
+  m_references:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 11500000, guid: 8d88bbc7b34d3fb5df33debc147f670d, type: 3}
+  - {fileID: 1709254077376921, guid: e0b16dea6135d8447bf67f4678f9881b, type: 2}
+  - {fileID: 1709254077376921, guid: f361ddfef93de1d4397af3906077926e, type: 2}
+  - {fileID: 4900000, guid: 204824034153f004a856d87d792b1839, type: 3}
+  - {fileID: 4900000, guid: 6e6db50eb05556b4c9044a9de9da909a, type: 3}
+  - {fileID: 2800000, guid: a9c93d29d85a9364d81e1b8b45ffa0ba, type: 3}
+  - {fileID: 2800000, guid: ea4302f6805b6734c9e3fdb9d2ab3f82, type: 3}
+  - {fileID: 2800000, guid: 76d363cd346f4204abd04159a8a13e1b, type: 3}
+  - {fileID: 2800000, guid: 062f95d644bf914408c2a5fd4dfcd512, type: 3}
+  - {fileID: 2800000, guid: b6de72ce470287d4395d514adc5d0d00, type: 3}
+  - {fileID: 2800000, guid: 5ee0a3278bdf0dc44a3a4dbe1bb25175, type: 3}
+  - {fileID: 2800000, guid: a9c93d29d85a9364d81e1b8b45ffa0ba, type: 3}
+  - {fileID: 2800000, guid: ea4302f6805b6734c9e3fdb9d2ab3f82, type: 3}
+  - {fileID: 2800000, guid: 76d363cd346f4204abd04159a8a13e1b, type: 3}
+  - {fileID: 2800000, guid: a9c93d29d85a9364d81e1b8b45ffa0ba, type: 3}
+  - {fileID: 2800000, guid: ea4302f6805b6734c9e3fdb9d2ab3f82, type: 3}
+  - {fileID: 2800000, guid: 76d363cd346f4204abd04159a8a13e1b, type: 3}
+  - {fileID: 2800000, guid: 062f95d644bf914408c2a5fd4dfcd512, type: 3}
+  - {fileID: 2800000, guid: b6de72ce470287d4395d514adc5d0d00, type: 3}
+  - {fileID: 2800000, guid: 5ee0a3278bdf0dc44a3a4dbe1bb25175, type: 3}
+  - {fileID: 2800000, guid: 062f95d644bf914408c2a5fd4dfcd512, type: 3}
+  - {fileID: 2800000, guid: b6de72ce470287d4395d514adc5d0d00, type: 3}
+  - {fileID: 2800000, guid: 5ee0a3278bdf0dc44a3a4dbe1bb25175, type: 3}
+  - {fileID: 2800000, guid: 9e67e25a1b1ab98489f5939c4ff9eb09, type: 3}
+  - {fileID: 2800000, guid: 3a3f69fb8be47bf4a9748d4d54d85207, type: 3}
+  - {fileID: 2800000, guid: dceb23dd296a232408eb0b48c34af042, type: 3}
+  m_data:
+    assetBundle: Episode_6_Levels
+    assetName: episode_6_level_1_data
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1709254077376921}
+  m_IsPrefabParent: 1

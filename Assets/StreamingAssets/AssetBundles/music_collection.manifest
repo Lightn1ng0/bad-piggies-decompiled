@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.6.8f1
+CRC: 1187018829
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 5ac002cbdadd04d9526701ca0f99a36c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 743107f2bb6078bebe12978cc27e828e
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f4d33ee759a72e6ad81ffcf23fc07b40
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/data/audio/backgroundmusic/BuildingMusic.prefab
+- Assets/data/audio/backgroundmusic/AmbientCave.prefab
+- Assets/data/audio/backgroundmusic/MusicTheme2.prefab
+- Assets/data/audio/backgroundmusic/InFlightMusic.prefab
+- Assets/data/audio/backgroundmusic/MusicTheme.prefab
+- Assets/data/audio/backgroundmusic/ABXmasInstrumental.prefab
+- Assets/data/audio/backgroundmusic/InFlightMusic2.prefab
+- Assets/data/audio/backgroundmusic/LevelSelectionMusic.prefab
+- Assets/data/audio/backgroundmusic/FeedingMusic.prefab
+Dependencies: []

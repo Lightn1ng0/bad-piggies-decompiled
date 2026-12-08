@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.6.8f1
+CRC: 3588511455
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4f2e3c5215a37ee7d9ce9067bde0f998
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 4439760abc4e6b8d9b50176edf7f18c8
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/data/levels/episode_1_sandbox/Level_Sandbox_02_data.bytes
+- Assets/data/levels/episode_6_sandbox/Episode_6_Ice Sandbox_data.bytes
+- Assets/data/levels/episode_1_sandbox/Level_Sandbox_05_data.bytes
+- Assets/data/levels/episode_1_sandbox/Level_Sandbox_04_data.bytes
+- Assets/data/levels/episode_4_sandbox/Level_Sandbox_08_data.bytes
+- Assets/data/levels/episode_2_sandbox/Level_Sandbox_09_data.bytes
+- Assets/data/levels/episode_1_sandbox/Level_Sandbox_03_data.bytes
+- Assets/data/levels/episode_6_sandbox/Episode_6_Tower Sandbox_data.bytes
+- Assets/data/levels/episode_4_sandbox/Level_Sandbox_07_data.bytes
+- Assets/data/levels/episode_2_sandbox/Level_Sandbox_10_data.bytes
+Dependencies: []

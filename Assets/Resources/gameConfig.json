@@ -1,0 +1,17 @@
+{
+    "ApplicationVersion": "2.3.6", 
+    "BuildTypeAppup": false, 
+    "BuildTypeChina": false, 
+    "BuildTypeContentLimited": false, 
+    "BuildTypeHD": true, 
+    "CustomerId": "GooglePlay", 
+    "EnableAds": false, 
+    "EnableCheats": true, 
+    "EnableFlurry": false, 
+    "EnableIAP": true, 
+    "EnableRovioNews": false, 
+    "EnableTrialModeSimulation": false, 
+    "IapProvider": "GooglePlay", 
+    "SkynestBackend": "production", 
+    "SvnRevision": "12577"
+}

@@ -1,0 +1,24 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.6.8f1
+CRC: 1309624172
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a9812759c44e867b54743460fcc245ae
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8e741cdf8829ffb365e0051b738d3c3b
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/data/levels/episode_mm/MMSandbox_data.bytes
+- Assets/data/levels/episode_6_sandbox/Episode_6_Dark Sandbox_data.bytes
+- Assets/data/levels/episode_1_sandbox/Level_Sandbox_01_data.bytes
+- Assets/data/levels/episode_4_sandbox/Level_Sandbox_06_data.bytes
+Dependencies: []
